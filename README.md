@@ -13,7 +13,7 @@ npm run build
 npm start
 ```
 
-Open http://127.0.0.1:4344. `dist/` is fully static and can be served by GitHub Pages for free. All runtime code and data are local; no map subscription, analytics, API key, account, or backend is required. Live demo: https://grimsyntaxcloud.github.io/city-atlas/. GitHub Actions validates and deploys main to GitHub Pages; public standard runners and Pages are free.
+Open http://127.0.0.1:4344. `dist/` is fully static and can be served by GitHub Pages for free. All runtime code and data are local; no map subscription, analytics, API key, account, or backend is required. Live demo: https://andresmacias-dev.github.io/city-atlas/. GitHub Actions validates and deploys main to GitHub Pages; public standard runners and Pages are free.
 
 ## Provenance
 
