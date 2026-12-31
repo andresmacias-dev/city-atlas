@@ -26,8 +26,7 @@ jobs:
       - run: npm audit --audit-level=low
       - run: npm test
       - run: npm run build
-      - uses: actions/upload-pages-artifact@v3
-        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: dist
   deploy:
@@ -44,5 +43,5 @@ jobs:
       group: github-pages
       cancel-in-progress: false
     steps:
-      - uses: actions/deploy-pages@v4
+      - uses: actions/deploy-pages@v5
         id: deployment
